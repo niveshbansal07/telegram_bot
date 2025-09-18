@@ -6,7 +6,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQueryHandler, ContextTypes, filters
 
 # ================= CONFIG =================
-BOT_TOKEN = "8281324836:AAEiFastFJk3gtKwD5jg-BpAZRo7cS0OGx0"   # 🔹 Put your bot token here
+BOT_TOKEN = "___"   # 🔹 Put your bot token here
 DOWNLOAD_DIR = "downloads"
 os.makedirs(DOWNLOAD_DIR, exist_ok=True)
 
@@ -116,3 +116,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
